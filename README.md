@@ -31,16 +31,25 @@ I build security automation, integrate security into delivery pipelines, and exp
   <img src="https://img.shields.io/badge/PostgreSQL-192B42?style=flat-square&logo=postgresql&logoColor=91C1DC" alt="PostgreSQL" />
 </p>
 
-**Security testing & triage**
+**Application security testing**
 
 <p>
   <img src="https://img.shields.io/badge/ZAP-192B42?style=flat-square&logo=zaproxy&logoColor=FFAD76" alt="ZAP" />
   <img src="https://img.shields.io/badge/Nuclei-192B42?style=flat-square" alt="Nuclei" />
   <img src="https://img.shields.io/badge/Noir-192B42?style=flat-square" alt="Noir" />
-  <img src="https://img.shields.io/badge/Semgrep-192B42?style=flat-square&logo=semgrep&logoColor=FFAD76" alt="Semgrep" />
-  <img src="https://img.shields.io/badge/Trivy-192B42?style=flat-square&logo=trivy&logoColor=FFAD76" alt="Trivy" />
   <img src="https://img.shields.io/badge/sqlmap-192B42?style=flat-square" alt="sqlmap" />
   <img src="https://img.shields.io/badge/Dalfox-192B42?style=flat-square" alt="Dalfox" />
+  <img src="https://img.shields.io/badge/Solidpoint_DAST-192B42?style=flat-square" alt="Solidpoint DAST" />
+  <img src="https://img.shields.io/badge/PT_BB-192B42?style=flat-square" alt="PT BB" />
+</p>
+
+**Code scanning, secrets & triage**
+
+<p>
+  <img src="https://img.shields.io/badge/Semgrep-192B42?style=flat-square&logo=semgrep&logoColor=FFAD76" alt="Semgrep" />
+  <img src="https://img.shields.io/badge/Trivy-192B42?style=flat-square&logo=trivy&logoColor=FFAD76" alt="Trivy" />
+  <img src="https://img.shields.io/badge/Kingfisher-192B42?style=flat-square" alt="Kingfisher" />
+  <img src="https://img.shields.io/badge/Gitleaks-192B42?style=flat-square" alt="Gitleaks" />
   <img src="https://img.shields.io/badge/DefectDojo-192B42?style=flat-square" alt="DefectDojo" />
 </p>
 
