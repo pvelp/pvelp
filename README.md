@@ -2,6 +2,13 @@
   <img src="assets/banner.jpg" alt="Pavel Toshchakov — Build. Secure. Automate. — DevSecOps, Product Security, AI Security" width="100%" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 899px)" srcset="https://raw.githubusercontent.com/pvelp/pvelp/main/assets/pipeline-mobile.svg" />
+    <img src="assets/pipeline.svg" alt="DevSecOps pipeline from pull request to production. Scan code, dependencies, secrets and IaC. Test and build the image, scan it, generate an SBOM and sign it. Run DAST and API tests in isolation. Verify the signature and release policy before deploying and monitoring the same image." />
+  </picture>
+</p>
+
 ## About me
 
 I'm a security engineer building tools and systems at the intersection of **DevSecOps, Product Security and AI Security**.
