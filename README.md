@@ -50,6 +50,7 @@ I build security automation, integrate security into delivery pipelines, and exp
   <img src="https://img.shields.io/badge/Trivy-192B42?style=flat-square&logo=trivy&logoColor=FFAD76" alt="Trivy" />
   <img src="https://img.shields.io/badge/Kingfisher-192B42?style=flat-square" alt="Kingfisher" />
   <img src="https://img.shields.io/badge/Gitleaks-192B42?style=flat-square" alt="Gitleaks" />
+  <img src="https://img.shields.io/badge/Dependency--Track-192B42?style=flat-square" alt="Dependency-Track" />
   <img src="https://img.shields.io/badge/DefectDojo-192B42?style=flat-square" alt="DefectDojo" />
 </p>
 
@@ -64,7 +65,7 @@ I build security automation, integrate security into delivery pipelines, and exp
   <img src="https://img.shields.io/badge/AppSec.Aigate-192B42?style=flat-square" alt="AppSec.Aigate" />
   <img src="https://img.shields.io/badge/LiteLLM-192B42?style=flat-square" alt="LiteLLM" />
   <img src="https://img.shields.io/badge/Open_WebUI-192B42?style=flat-square&logo=openwebui&logoColor=FFAD76" alt="Open WebUI" />
-  <sub>and others</sub>
+  <img src="https://img.shields.io/badge/and_others-192B42?style=flat-square" alt="and others" />
 </p>
 
 **Security:** SAST · SCA · DAST · Container Security · Secrets Detection · LLM Security
